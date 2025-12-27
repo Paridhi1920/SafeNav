@@ -7,6 +7,8 @@ from routes.route_finder_routes import route_finder_bp
 from routes.statistics_routes import statistics_bp
 from routes.dashboard_routes import dashboard_bp
 
+import utils.transport
+import utils.session
 app = Flask(__name__, static_folder="static")
 CORS(app)  # Enable Cross-Origin for frontend-backend communication
 
